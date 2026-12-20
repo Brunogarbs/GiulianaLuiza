@@ -7,7 +7,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Sombra no topo ao rolar
     const topo = document.getElementById('topo');
-    const aoRolar = () => topo.classList.toggle('rolou', window.scrollY > 10);
+    const whats = document.querySelector('.whats-flutuante');
+    const aoRolar = () => {
+        topo.classList.toggle('rolou', window.scrollY > 10);
+        whats.classList.toggle('mostrar', window.scrollY > 450);
+    };
     window.addEventListener('scroll', aoRolar, { passive: true });
     aoRolar();
 
