@@ -3,6 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        // Liga as animações e decide se mostra a abertura (uma vez por aba)
+        (function (d) {
+            d.classList.add('js');
+            try {
+                var reduzir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (!reduzir && !sessionStorage.getItem('aberturaVista')) {
+                    d.classList.add('tem-abertura');
+                    sessionStorage.setItem('aberturaVista', '1');
+                    setTimeout(function () { d.classList.add('abertura-fim'); }, 3400);
+                }
+            } catch (e) {}
+        })(document.documentElement);
+    </script>
     <title>Giuliana Luiza | Psicóloga na Berrini (SP) e Online · CRP 06/215756</title>
     <meta name="description" content="Psicóloga Giuliana Luiza (CRP 06/215756). Atendimento online e presencial na Berrini, São Paulo. Terapia Cognitivo-Comportamental para adultos, crianças e adolescentes, clínica do luto e avaliação neuropsicológica infantil. Agende pelo WhatsApp.">
     <meta name="theme-color" content="#1f4b57">
@@ -46,6 +60,17 @@
 </head>
 <body>
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- Abertura animada -->
+    <div class="abertura" aria-hidden="true">
+        <div class="abertura__marca">
+            <svg class="abertura__anel" viewBox="0 0 200 200"><circle cx="100" cy="100" r="94"/></svg>
+            <span class="abertura__g">G</span><span class="abertura__l">L</span>
+        </div>
+        <p class="abertura__nome">Giuliana Luiza<span>Psicóloga</span></p>
+    </div>
+
+    <div class="progresso" aria-hidden="true"></div>
 
     <header class="topo" id="topo">
         <div class="container topo__inner">
