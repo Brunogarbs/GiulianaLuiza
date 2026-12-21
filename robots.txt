@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://brunogarbs.github.io/GiulianaLuiza/sitemap.xml
+Sitemap: https://giulianaluiza.com.br/sitemap.xml
