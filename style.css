@@ -39,7 +39,9 @@ h1, h2, h3 {
     line-height: 1.2;
     color: var(--petroleo-escuro);
 }
-h1 { font-size: clamp(2.1rem, 4.6vw, 3.3rem); letter-spacing: -.01em; }
+h1, .hero__titulo { font-size: clamp(2.1rem, 4.6vw, 3.3rem); letter-spacing: -.01em; }
+.hero__titulo { font-family: var(--serif); font-weight: 600; line-height: 1.2; color: var(--petroleo-escuro); }
+h1.selo { font-family: var(--sans); font-size: .8rem; line-height: 1.5; letter-spacing: .12em; color: var(--rosa); }
 h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); }
 h3 { font-size: 1.2rem; }
 
@@ -327,15 +329,15 @@ h3 { font-size: 1.2rem; }
 
 /* ---------- Entrada do topo e do hero ---------- */
 .js .topo { animation: topoDesce .8s var(--suave) calc(var(--base) - .1s) both; }
-.js .hero__texto > :not(h1) { animation: sobe .9s var(--suave) both; }
+.js .hero__texto > :not(.hero__titulo) { animation: sobe .9s var(--suave) both; }
 .js .hero__texto > :nth-child(1) { animation-delay: var(--base); }
 .js .hero__texto > :nth-child(3) { animation-delay: calc(var(--base) + .55s); }
 .js .hero__texto > :nth-child(4) { animation-delay: calc(var(--base) + .7s); }
 .js .hero__texto > :nth-child(5) { animation-delay: calc(var(--base) + .85s); }
 .js .hero__texto > :nth-child(6) { animation-delay: calc(var(--base) + 1s); }
 
-.js .hero h1:not(.dividido) { opacity: 0; }
-.js .hero h1 .palavra > span { animation: palavraSobe .9s var(--suave) both; animation-delay: calc(var(--base) + .1s + var(--i) * 55ms); }
+.js .hero__titulo:not(.dividido) { opacity: 0; }
+.js .hero__titulo .palavra > span { animation: palavraSobe .9s var(--suave) both; animation-delay: calc(var(--base) + .1s + var(--i) * 55ms); }
 
 .js .hero__foto img { animation: fotoRevela 1.4s cubic-bezier(.7, 0, .2, 1) calc(var(--base) + .1s) both; }
 .js .hero__foto::before { animation: formaEntra 1s var(--suave) calc(var(--base) + .7s) both; }
@@ -452,6 +454,6 @@ h3 { font-size: 1.2rem; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
     .js .revelar { opacity: 1; translate: none; scale: none; filter: none; }
     .js .palavra > span { translate: none; }
-    .js .hero h1 { opacity: 1; }
+    .js .hero__titulo { opacity: 1; }
     .abertura { display: none !important; }
 }

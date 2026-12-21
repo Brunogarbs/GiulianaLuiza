@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
             .join(' ');
         el.classList.add('dividido');
     };
-    document.querySelectorAll('.hero h1, .secao h2, .cta h2').forEach(dividir);
+    document.querySelectorAll('.hero__titulo, .secao h2, .cta h2').forEach(dividir);
 
     // Topo, barra de progresso, botão flutuante e parallax da foto
     const topo = document.getElementById('topo');
