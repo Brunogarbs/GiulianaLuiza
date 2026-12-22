@@ -230,6 +230,32 @@ h3 { font-size: 1.2rem; }
 .faq details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
 .faq details p { padding: 0 1.4rem 1.25rem; color: var(--texto-suave); }
 
+/* Localização */
+.local { display: grid; grid-template-columns: .8fr 1.2fr; gap: 1.5rem; align-items: stretch; }
+.local__info {
+    background: #fff; border: 1px solid var(--linha); border-radius: var(--raio);
+    padding: 2rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1.75rem;
+}
+.local__lista { list-style: none; display: grid; gap: 1.25rem; }
+.local__lista li { display: flex; gap: .9rem; align-items: flex-start; }
+.local__lista svg {
+    flex: none; width: 44px; height: 44px; padding: 10px; border-radius: 12px;
+    background: rgba(31, 75, 87, .08); color: var(--petroleo);
+}
+.local__lista strong { display: block; font-family: var(--serif); color: var(--petroleo-escuro); font-size: 1.05rem; }
+.local__lista span { color: var(--texto-suave); line-height: 1.5; }
+.local__acoes { display: flex; flex-wrap: wrap; gap: .75rem; }
+.local__mapa {
+    border-radius: var(--raio); overflow: hidden; min-height: 380px;
+    border: 1px solid var(--linha); background: var(--areia); box-shadow: var(--sombra);
+}
+.local__mapa iframe { width: 100%; height: 100%; min-height: 380px; border: 0; display: block; }
+@media (max-width: 900px) {
+    .local { grid-template-columns: 1fr; }
+    .local__mapa, .local__mapa iframe { min-height: 320px; }
+    .local__acoes .btn { flex: 1 1 100%; }
+}
+
 /* CTA */
 .cta {
     background: linear-gradient(135deg, var(--petroleo) 0%, var(--petroleo-escuro) 100%);
