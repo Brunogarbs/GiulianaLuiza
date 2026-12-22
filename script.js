@@ -70,6 +70,8 @@ document.addEventListener('DOMContentLoaded', () => {
         ['.cards .card', 'card', true],
         ['.passos li', 'sobe', true],
         ['.faq details', 'direita', true],
+        ['.local__info', 'esquerda', false],
+        ['.local__mapa', 'direita', false],
         ['.cta__inner > :not(h2)', 'sobe', true],
         ['.rodape__inner > *', 'sobe', true],
     ];
